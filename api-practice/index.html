@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Working with APIs</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Dog fetcher</h1>
+    <p class="intro">Pictures from the free <a href="https://dog.ceo/dog-api/">Dog API</a>. No account or key needed.</p>
+
+    <form id="search">
+      <label for="breed">Breed</label>
+      <div class="row">
+        <input type="text" id="breed" name="breed" placeholder="ridgeback, boerboel, beagle" autocomplete="off">
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <button type="button" id="another">New image</button>
+
+    <p id="status" role="status"></p>
+    <img id="photo" alt="" hidden>
+  </main>
+</body>
+</html>
