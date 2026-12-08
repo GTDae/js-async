@@ -54,6 +54,9 @@ async function loadImage() {
     // Reached by our own thrown errors and by real network failures.
     const offline = error instanceof TypeError; // what fetch rejects with when the request never completed
     showStatus(offline ? "Could not reach the Dog API. Check your connection." : error.message, true);
+    // Take the last picture down. Left up under an error it reads as the
+    // answer to a search that in fact found nothing.
+    photo.hidden = true;
   } finally {
     anotherButton.disabled = false;
   }
